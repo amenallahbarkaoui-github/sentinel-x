@@ -1766,40 +1766,6 @@ Notifications are formatted using rich Telegram HTML messages.
 
 Sentinel-X incorporates configuration restrictions, structured AI validation and conservative exchange permission practices.
 
-## Security Architecture
-
-```mermaid
-flowchart TD
-    A["Environment Credentials"] --> B["API Authentication"]
-
-    B --> C["Binance Exchange"]
-    B --> D["GLM-5.1 API"]
-    B --> E["Telegram Bot API"]
-
-    C --> F["Read Permission"]
-    C --> G["Trade Permission"]
-    C -.-> H["Withdrawal Disabled"]
-
-    D --> I["Structured Tool Calling"]
-    I --> J["Pydantic Validation"]
-
-    E --> K["Authorized Access"]
-
-    J --> L["Decision Gate"]
-    L --> M["Runtime Risk Controls"]
-
-    classDef auth fill:#1e40af,stroke:#60a5fa,color:#fff
-    classDef secure fill:#065f46,stroke:#34d399,color:#fff
-    classDef disabled fill:#991b1b,stroke:#f87171,color:#fff
-    classDef ai fill:#5b21b6,stroke:#a78bfa,color:#fff
-
-    class A,B,C,D,E auth
-    class F,G,K,M secure
-    class H disabled
-    class I,J,L ai
-```
-
-The diagram illustrates the recommended credential and permission configuration.
 
 ## Security Guidelines
 
