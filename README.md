@@ -1620,38 +1620,7 @@ flowchart TD
 
 The project reports **83 passing tests** covering unit and integration behavior across its core modules.
 
-## Test Coverage Architecture
 
-```mermaid
-flowchart TD
-    A["pytest · 83 Tests"]
-
-    A --> B["Data Validation"]
-    A --> C["Trading Intelligence"]
-    A --> D["News and NLP"]
-    A --> E["Infrastructure"]
-
-    B --> F["Pydantic Contracts"]
-    B --> G["Technical Indicators"]
-
-    C --> H["L1 Rule Engine"]
-    C --> I["L2 Heuristic Validator"]
-    C --> J["L3 Decision Gate"]
-
-    D --> K["FinBERT Inference"]
-    D --> L["RSS Deduplication"]
-
-    E --> M["Graph Memory CRUD"]
-    E --> N["Telegram Formatting"]
-
-    classDef root fill:#065f46,stroke:#34d399,color:#fff
-    classDef category fill:#5b21b6,stroke:#a78bfa,color:#fff
-    classDef test fill:#1e40af,stroke:#60a5fa,color:#fff
-
-    class A root
-    class B,C,D,E category
-    class F,G,H,I,J,K,L,M,N test
-```
 
 ## Run the Full Test Suite
 
